@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Store | Tecnologia para todos</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="scripts.js" defer></script>
+</head>
+
+<body class="tema-escuro">
+
+    <!-- Cabeçalho -->
+    <header id="inicio">
+        <div class="cabecalho">
+            <div class="marca">
+                <h1>Tech Store</h1>
+                <p>Tecnologia para o seu dia a dia</p>
+            </div>
+
+            <button type="button" id="btnTema">
+                Tema claro
+            </button>
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#pagamentos">Pagamentos</a>
+            <a href="#simuladores">Simuladores</a>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+
+        <!-- Apresentação da loja -->
+        <section class="apresentacao">
+            <span class="destaque">TECNOLOGIA E INOVAÇÃO</span>
+
+            <h2 id="saudacao">Bem-vindo à Tech Store!</h2>
+
+            <p>
+                Encontre a tecnologia ideal para você.
+                Conheça nossos produtos, simule suas compras
+                e planeje seus próximos investimentos em tecnologia.
+            </p>
+
+            <div class="personalizacao">
+                <label for="nomeUsuario">Como podemos chamar você?</label>
+
+                <div class="grupo-campo">
+                    <input type="text" id="nomeUsuario"
+                        placeholder="Digite seu nome">
+
+                    <button type="button" id="btnSaudacao">
+                        Personalizar
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Indicadores da loja -->
+        <section class="indicadores" aria-label="Benefícios da loja">
+
+            <div class="indicador">
+                <span>Produtos disponíveis</span>
+                <strong>10</strong>
+                <p>Tecnologia para diferentes necessidades</p>
+            </div>
+
+            <div class="indicador">
+                <span>Desconto por quantidade</span>
+                <strong>Até 10%</strong>
+                <p>Economize comprando mais</p>
+            </div>
+
+            <div class="indicador">
+                <span>Parcelamento</span>
+                <strong>Até 12x</strong>
+                <p>Planeje suas compras</p>
+            </div>
+
+        </section>
+
+        <div class="layout-principal">
+
+            <div class="conteudo-principal">
+
+                <!-- Catálogo de produtos -->
+                <section id="produtos">
+
+                    <div class="titulo-secao">
+                        <div>
+                            <h2>Nossos produtos</h2>
+                            <p>Conheça nosso catálogo de tecnologia.</p>
+                        </div>
+
+                        <button type="button" id="btnCatalogo"
+                            aria-controls="catalogo"
+                            aria-expanded="true">
+                            Ocultar catálogo
+                        </button>
+                    </div>
+
+                    <div class="catalogo" id="catalogo">
+
+                        <!-- Produto 1 -->
+                        <article class="produto">
+                            <img src="imagens/headphone.jpg"
+                                alt="Headphone Bluetooth sem fio">
+
+                            <div class="produto-info">
+                                <span class="categoria">Áudio</span>
+                                <h3>Headphone Bluetooth</h3>
+                                <p>
+                                    Conectividade sem fio e conforto
+                                    para ouvir músicas e vídeos.
+                                </p>
+                                <strong class="preco">R$ 149,90</strong>
+                                <a class="link-simulador" href="#compra">
+                                    Simular compra
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Produto 2 -->
+                        <article class="produto">
+                            <img src="imagens/mouse.jpg"
+                                alt="Mouse sem fio para computador">
+
+                            <div class="produto-info">
+                                <span class="categoria">Informática</span>
+                                <h3>Mouse sem fio</h3>
+                                <p>
+                                    Praticidade e precisão para
+                                    estudos, trabalho e navegação.
+                                </p>
+                                <strong class="preco">R$ 79,90</strong>
+                                <a class="link-simulador" href="#compra">
+                                    Simular compra
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Produto 3 -->
+                        <article class="produto">
+                            <img src="imagens/teclado.jpg"
+                                alt="Teclado mecânico com iluminação RGB">
+
+                            <div class="produto-info">
+                                <span class="categoria">Periféricos</span>
+                                <h3>Teclado mecânico</h3>
+                                <p>
+                                    Teclas precisas e iluminação RGB
+                                    para trabalho e jogos.
+                                </p>
+                                <strong class="preco">R$ 199,90</strong>
+                                <a class="link-simulador" href="#compra">
+                                    Simular compra
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Produto 4 -->
+                        <article class="produto">
+                            <img src="imagens/webcam.jpg"
+                                alt="Webcam para computador">
+
+                            <div class="produto-info">
+                                <span class="categoria">Comunicação</span>
+                                <h3>Webcam Full HD</h3>
+                                <p>
+                                    Imagens de alta definição para
+                                    reuniões e aulas online.
+                                </p>
+                                <strong class="preco">R$ 179,90</strong>
+                                <a class="link-simulador" href="#compra">
+                                    Simular compra
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Produto 5 -->
+                        <article class="produto">
+                            <img src="imagens/smartwatch.jpg"
+                                alt="Relógio inteligente digital">
+
+                            <div class="produto-info">
+                                <span class="categoria">Wearables</span>
+                                <h3>Smartwatch</h3>
+                                <p>
+                                    Acompanhe atividades, horários
+                                    e notificações no seu pulso.
+                                </p>
+                                <strong class="preco">R$ 249,90</strong>
+                                <a class="link-simulador" href="#compra">
+                                    Simular compra
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Produto 6 -->
+                        <article class="produto">
+                            <img src="imagens/caixa-de-som.jpg"
+                                alt="Caixa de som Bluetooth portátil">
+
+                            <div class="produto-info">
+                                <span class="categoria">Áudio</span>
+                                <h3>Caixa de som Bluetooth</h3>
+                                <p>
+                                    Som portátil e conexão sem fio
+                                    para diferentes ambientes.
+                                </p>
+                                <strong class="preco">R$ 129,90</strong>
+                                <a class="link-simulador" href="#compra">
+                                    Simular compra
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Produto 7 -->
+                        <article class="produto">
+                            <img src="imagens/smartphone.jpg"
+                                alt="Smartphone com tela sensível ao toque">
+
+                            <div class="produto-info">
+                                <span class="categoria">Celulares</span>
+                                <h3>Smartphone 128 GB</h3>
+                                <p>
+                                    Armazenamento e desempenho
+                                    para as tarefas do cotidiano.
+                                </p>
+                                <strong class="preco">R$ 1.299,90</strong>
+                                <a class="link-simulador" href="#compra">
+                                    Simular compra
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Produto 8 -->
+                        <article class="produto">
+                            <img src="imagens/ssd.jpg"
+                                alt="Unidade de armazenamento SSD externo">
+
+                            <div class="produto-info">
+                                <span class="categoria">Armazenamento</span>
+                                <h3>SSD externo 500 GB</h3>
+                                <p>
+                                    Armazene documentos, fotografias
+                                    e arquivos com praticidade.
+                                </p>
+                                <strong class="preco">R$ 299,90</strong>
+                                <a class="link-simulador" href="#compra">
+                                    Simular compra
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Produto 9 -->
+                        <article class="produto">
+                            <img src="imagens/powerbank.jpg"
+                                alt="Carregador portátil power bank">
+
+                            <div class="produto-info">
+                                <span class="categoria">Acessórios</span>
+                                <h3>Power bank 10.000 mAh</h3>
+                                <p>
+                                    Energia portátil para carregar
+                                    seus dispositivos fora de casa.
+                                </p>
+                                <strong class="preco">R$ 119,90</strong>
+                                <a class="link-simulador" href="#compra">
+                                    Simular compra
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Produto 10 -->
+                        <article class="produto">
+                            <img src="imagens/controle.jpg"
+                                alt="Controle de videogame sem fio">
+
+                            <div class="produto-info">
+                                <span class="categoria">Games</span>
+                                <h3>Controle sem fio</h3>
+                                <p>
+                                    Conforto e liberdade de movimento
+                                    durante suas partidas.
+                                </p>
+                                <strong class="preco">R$ 189,90</strong>
+                                <a class="link-simulador" href="#compra">
+                                    Simular compra
+                                </a>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- Tabela de pagamentos -->
+                <section id="pagamentos" class="secao-pagamentos">
+                    <h2>Formas de pagamento</h2>
+
+                    <p>
+                        Confira as condições utilizadas
+                        nos nossos simuladores.
+                    </p>
+
+                    <div class="tabela-container">
+                        <table>
+                            <caption>Condições de pagamento da Tech Store</caption>
+
+                            <thead>
+                                <tr>
+                                    <th scope="col">Pagamento</th>
+                                    <th scope="col">Condição</th>
+                                    <th scope="col">Benefício</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>Pix</td>
+                                    <td>À vista</td>
+                                    <td>5% de desconto</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Débito</td>
+                                    <td>À vista</td>
+                                    <td>Sem alteração</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Crédito</td>
+                                    <td>Cartão</td>
+                                    <td>3% de acréscimo</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p class="observacao">
+                        O simulador de parcelamento apresenta
+                        até 12 parcelas sem juros adicionais
+                        sobre o valor informado.
+                    </p>
+                </section>
+
+                <!-- Benefícios da loja -->
+                <section class="beneficios">
+                    <h2>Compre com planejamento</h2>
+
+                    <div class="beneficio">
+                        <h3>Desconto por quantidade</h3>
+                        <p>
+                            Compre 3 ou 4 unidades e receba 5%
+                            de desconto. A partir de 5 unidades,
+                            o desconto será de 10%.
+                        </p>
+                    </div>
+
+                    <div class="beneficio">
+                        <h3>Frete grátis</h3>
+                        <p>
+                            Disponível para compras a partir de
+                            R$ 200,00 ou com o cupom FRETE,
+                            desde que a entrega não seja expressa.
+                        </p>
+                    </div>
+
+                    <div class="beneficio">
+                        <h3>Planejamento financeiro</h3>
+                        <p>
+                            Descubra quanto tempo você precisa
+                            economizar para adquirir um produto.
+                        </p>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- Área lateral de simuladores -->
+            <aside id="simuladores">
+
+                <div class="titulo-secao">
+                    <h2>Simuladores</h2>
+                    <p>Planeje sua próxima compra.</p>
+                </div>
+
+                <!-- Simulador 1 -->
+                <section class="simulador" id="compra">
+
+                    <span class="numero-simulador">01</span>
+                    <h3>Simulador de compra</h3>
+
+                    <p>
+                        Calcule o subtotal, o desconto
+                        e verifique o benefício de frete.
+                    </p>
+
+                    <label for="produtoCompra">Produto</label>
+
+                    <select id="produtoCompra">
+                        <option value="">Selecione um produto</option>
+                        <option value="149.90">Headphone Bluetooth</option>
+                        <option value="79.90">Mouse sem fio</option>
+                        <option value="199.90">Teclado mecânico</option>
+                        <option value="179.90">Webcam Full HD</option>
+                        <option value="249.90">Smartwatch</option>
+                        <option value="129.90">Caixa de som Bluetooth</option>
+                        <option value="1299.90">Smartphone 128 GB</option>
+                        <option value="299.90">SSD externo 500 GB</option>
+                        <option value="119.90">Power bank</option>
+                        <option value="189.90">Controle sem fio</option>
+                    </select>
+
+                    <label for="precoUnitario">Preço unitário (R$)</label>
+                    <input type="number" id="precoUnitario"
+                        min="0.01" step="0.01"
+                        placeholder="Ex.: 149,90">
+
+                    <label for="quantidade">Quantidade</label>
+                    <input type="number" id="quantidade"
+                        min="1" step="1" placeholder="Ex.: 3">
+
+                    <label for="cupom">Cupom de frete (opcional)</label>
+                    <input type="text" id="cupom"
+                        placeholder="Ex.: FRETE">
+
+                    <label for="tipoEntrega">Tipo de entrega</label>
+
+                    <select id="tipoEntrega">
+                        <option value="normal">Normal</option>
+                        <option value="expressa">Expressa</option>
+                    </select>
+
+                    <div class="botoes">
+                        <button type="button" id="btnCompra">
+                            Calcular compra
+                        </button>
+
+                        <button type="button" id="btnLimparCompra"
+                            class="btn-secundario">
+                            Limpar
+                        </button>
+                    </div>
+
+                    <div id="resultadoCompra" class="resultado"
+                        role="status" aria-live="polite">
+                        Aguardando simulação.
+                    </div>
+
+                </section>
+
+                <!-- Simulador 2 -->
+                <section class="simulador">
+
+                    <span class="numero-simulador">02</span>
+                    <h3>Forma de pagamento</h3>
+
+                    <p>
+                        Descubra o valor final de acordo
+                        com a forma de pagamento.
+                    </p>
+
+                    <label for="valorPagamento">Valor da compra (R$)</label>
+                    <input type="number" id="valorPagamento"
+                        min="0.01" step="0.01"
+                        placeholder="Ex.: 500,00">
+
+                    <label for="formaPagamento">Forma de pagamento</label>
+
+                    <select id="formaPagamento">
+                        <option value="">Selecione uma opção</option>
+                        <option value="pix">Pix</option>
+                        <option value="debito">Débito</option>
+                        <option value="credito">Crédito</option>
+                    </select>
+
+                    <div class="botoes">
+                        <button type="button" id="btnPagamento">
+                            Calcular pagamento
+                        </button>
+
+                        <button type="button" id="btnLimparPagamento"
+                            class="btn-secundario">
+                            Limpar
+                        </button>
+                    </div>
+
+                    <div id="resultadoPagamento" class="resultado"
+                        role="status" aria-live="polite">
+                        Aguardando simulação.
+                    </div>
+
+                </section>
+
+                <!-- Simulador 3 -->
+                <section class="simulador">
+
+                    <span class="numero-simulador">03</span>
+                    <h3>Simulador de parcelamento</h3>
+
+                    <p>
+                        Consulte as opções de parcelamento
+                        de 1 a 12 vezes.
+                    </p>
+
+                    <label for="valorParcelamento">
+                        Valor da compra (R$)
+                    </label>
+
+                    <input type="number" id="valorParcelamento"
+                        min="0.01" step="0.01"
+                        placeholder="Ex.: 1200,00">
+
+                    <div class="botoes">
+                        <button type="button" id="btnParcelamento">
+                            Simular parcelas
+                        </button>
+
+                        <button type="button" id="btnLimparParcelamento"
+                            class="btn-secundario">
+                            Limpar
+                        </button>
+                    </div>
+
+                    <div id="resultadoParcelamento" class="resultado"
+                        role="status" aria-live="polite">
+                        Aguardando simulação.
+                    </div>
+
+                </section>
+
+                <!-- Simulador 4 -->
+                <section class="simulador">
+
+                    <span class="numero-simulador">04</span>
+                    <h3>Planejamento de compra</h3>
+
+                    <p>
+                        Descubra quantos meses serão necessários
+                        para economizar o valor de um produto.
+                    </p>
+
+                    <label for="valorProduto">Valor do produto (R$)</label>
+                    <input type="number" id="valorProduto"
+                        min="0.01" step="0.01"
+                        placeholder="Ex.: 1500,00">
+
+                    <label for="economiaMensal">Economia mensal (R$)</label>
+                    <input type="number" id="economiaMensal"
+                        min="0.01" step="0.01"
+                        placeholder="Ex.: 200,00">
+
+                    <div class="botoes">
+                        <button type="button" id="btnPlanejamento">
+                            Calcular planejamento
+                        </button>
+
+                        <button type="button" id="btnLimparPlanejamento"
+                            class="btn-secundario">
+                            Limpar
+                        </button>
+                    </div>
+
+                    <div id="resultadoPlanejamento" class="resultado"
+                        role="status" aria-live="polite">
+                        Aguardando simulação.
+                    </div>
+
+                </section>
+
+                <!-- Limpeza geral -->
+                <button type="button" id="btnLimparTudo"
+                    class="btn-limpar-tudo">
+                    Limpar todos os simuladores
+                </button>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <h2>Tech Store</h2>
+        <p>Tecnologia para o seu dia a dia.</p>
+
+        <div class="identificacao">
+            <p>Desenvolvido por: João Arthur</p>
+            <p>IFPI - Técnico em Desenvolvimento de Sistemas</p>
+            <p>Disciplina: Programação para a Web Front-End</p>
+            <p>Professor: Ely Miranda</p>
+            <p>2026</p>
+        </div>
+
+        <p class="aviso">
+            Projeto acadêmico. Os produtos, preços e condições
+            são fictícios e utilizados para fins educacionais.
+            Nenhuma compra real é realizada.
+        </p>
+
+        <a href="#inicio">Voltar ao início</a>
+    </footer>
+
+</body>
+
+</html>
