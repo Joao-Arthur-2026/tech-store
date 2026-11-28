@@ -1,4 +1,3 @@
-
 # Tech Store
 
 > Tecnologia para o seu dia a dia.
@@ -37,7 +36,7 @@ alternar para o tema claro.
 
 A aplicação será disponibilizada através do GitHub Pages.
 
-**Link:** [Inserir link da aplicação após a publicação]
+Link: (https://joao-arthur-2026.github.io/tech-store/)
 
 ## 4. Tecnologias utilizadas
 
